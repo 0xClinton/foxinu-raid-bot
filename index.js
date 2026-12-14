@@ -1,3 +1,5 @@
+const http = require('http');
+http.createServer((req, res) => res.end('FOX INU RAID BOT IS RUNNING')).listen(process.env.PORT || 10000);
 const TelegramBot = require('node-telegram-bot-api');
 const fs = require('fs');
 
